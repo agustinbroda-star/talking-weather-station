@@ -102,7 +102,7 @@ all("[data-image]").forEach(btn=>btn.addEventListener("click",()=>{
   const img=btn.querySelector("img"),big=$("#zoom img");
   big.src=img.src;big.alt=img.alt;$("#zoom").showModal();
 }));
-$(".copybtn").addEventListener("click",async()=>{
+$(".copybtn")?.addEventListener("click",async()=>{
   const block=$("#source code"),btn=$(".copybtn span");
   try{
     await navigator.clipboard.writeText(block.textContent);
