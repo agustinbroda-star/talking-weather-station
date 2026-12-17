@@ -1,0 +1,7 @@
+record,source,source_position_mm_ss,temperature_C,relative_humidity_percent,pressure_hPa
+1,IMG_0317,Photo,27.6,51.4,1005.6
+2,IMG_0319,00:03,27.7,52.2,1005.7
+3,IMG_0319,00:24,27.7,51.5,1005.6
+4,IMG_0321,00:00,27.7,51.3,1005.6
+5,IMG_0321,00:39,28.4,59.4,1005.7
+6,IMG_0328,00:13,29.0,48.5,1003.1
